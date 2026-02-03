@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="guess.css">
+</head>
+<body>
+    <div class="wrapper">
+        <div class="container"> 
+            <p id="limit">Devinnez un nombre entre 1 et 10</p>
+        <p id="mytext">Entrez le nombre ci dessous</p>
+        <input type="text" id="userInput" autocomplete="off">
+        
+        <div class="buttons">
+            <button id="submit">Entrer</button>
+        <button id="replay">Rejouer</button>
+        </div>
+         <p >Valeur Saisie: <span id="historique"></span></p>
+       <div><p ></p>Tentatives Restantes: <span id="type"></span></div>
+    </div>
+       
+    </div>
+    <div class="right">
+
+            <select name="" id="level">
+                <option value="facile">Facile</option>
+                <option value="Moyen">Moyen</option>
+                <option value="Difficile">Difficile</option>
+            </select>
+
+    
+            <input type="number" id="min" value="1" oninput="">
+            <input type="number" id="max" value="10" oninput="">
+            <button id="rand">submettre</button>
+        
+    </div>
+   
+    <script src="guess.js"></script>
+</body>
+</html>

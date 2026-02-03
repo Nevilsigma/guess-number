@@ -1,0 +1,94 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+body{
+   display: flex;
+
+   justify-content: center;
+   align-items: center;
+   height: 100vh;
+   background: linear-gradient(to left, rgba(115, 248, 248, 0.945), rgba(132, 248, 219, 0.397));
+}
+#mytext{
+    color: red;
+}
+.wrapper{
+    background-color: aqua;
+    box-shadow: -50px -50px 8px rgba(2, 39, 34, 0.664);
+    height: 400px;
+    width: 500px;
+    border-radius: 8px;
+    border: #000;
+
+}
+.container{
+    display: flex;
+    flex-direction:column;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+}
+button{
+    margin-top: 50px;
+    padding: 8px 24px ;
+    border-radius: 6px;
+    border: none;
+    background-color: #fff;
+    font-size: 18px;
+    margin-left: 18px;
+    cursor: pointer;
+}
+button:hover{
+    background-color: rgba(2, 39, 34, 0.664);
+    color: aqua;
+}
+#min{
+    border: 4px solid green;
+    text-align: center;
+    width: 70px;
+    height: 40px;
+    border-radius: 8px;
+    
+}
+#rand{
+ transition-duration: 5ms;
+}
+#max{
+    border:4px solid red;
+    text-align: center;
+    width: 70px;
+    height: 40px;
+    border-radius: 8px;
+}
+select{
+ margin-bottom: 40px;
+ padding: 6px 8px;
+}
+.right{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    margin-left: 10px;
+}
+
+#userInput{
+    padding: 8px 40px;
+    border-radius: 6px;
+    border: none;
+    margin-top: 30px;
+    cursor: pointer;
+}
+p{
+    font-size: 20px;
+    margin-top: 10px;
+    font-weight: 500;
+}
+#type{
+    font-size: 16px;
+}
+#historique{
+    font-size: 16px;
+}
